@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.gradio/
+
+# arquivos de mídia e transcrições
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.ogg
+*.opus
+*.srt
+*.txt
+!requirements.txt
